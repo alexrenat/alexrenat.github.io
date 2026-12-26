@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexrenat.github.io/sitemap.xml

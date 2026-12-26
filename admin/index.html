@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' https://endeared-railroad-scored.ngrok-free.dev; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; base-uri 'none'; form-action 'self'; object-src 'none'"
+    />
+    <title>Редактор · Alexrenat</title>
+    <link rel="icon" href="/assets/logo.svg" />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/admin/admin.css" />
+    <script type="module" src="/admin/app.js"></script>
+  </head>
+  <body>
+    <div id="locked" hidden>
+      <img src="/assets/logo.svg" width="48" alt="" />
+      <h2>Редактор Alexrenat</h2>
+      <p id="reason"></p>
+      <button class="primary" id="login" hidden>Войти через GitHub</button><a href="/">← В блог</a>
+    </div>
+    <div id="studio" hidden>
+      <aside>
+        <div class="identity">
+          <img width="34" height="34" src="/assets/alex.jpg" alt="" /> Alexrenat
+          <button id="hide" title="Закрыть список"></button>
+        </div>
+        <button id="new" class="primary">Новая запись</button>
+        <input
+          id="find"
+          type="search"
+          placeholder="Поиск по записям"
+          aria-label="Поиск по записям"
+        />
+        <div id="list"></div>
+        <div class="links">
+          <a id="openSite" href="/" target="_blank" rel="noopener">Открыть блог ↗</a
+          ><button id="exit">Выйти</button>
+        </div>
+      </aside>
+      <div id="canvas">
+        <div class="topline">
+          <button id="toggle" title="Список записей"></button
+          ><span id="status" role="status"></span> <button id="preview">Предпросмотр</button
+          ><button id="publish" class="primary">Опубликовать</button
+          ><button id="more" title="Действия с записью">•••</button>
+        </div>
+        <div id="notice" role="alert" hidden></div>
+        <div id="options" hidden>
+          <a target="_blank" rel="noopener" id="viewPost">Открыть на сайте ↗</a
+          ><button id="unpublish">Снять с публикации</button
+          ><button id="discard">Удалить черновик</button>
+        </div>
+        <div id="paper">
+          <div class="coverbar">
+            <button id="photo">Добавить обложку</button><button id="remove" hidden>Убрать</button>
+          </div>
+          <img id="picture" alt="Обложка" hidden />
+          <textarea
+            id="title"
+            rows="1"
+            maxlength="180"
+            placeholder="Заголовок"
+            aria-label="Заголовок"
+          ></textarea>
+          <textarea
+            id="summary"
+            rows="1"
+            maxlength="480"
+            placeholder="Короткое описание для ленты и поиска"
+            aria-label="Описание"
+          ></textarea>
+          <div class="fields">
+            <label
+              >Рубрика<input
+                id="category"
+                maxlength="36"
+                placeholder="Заметки"
+                list="categoryList" /></label
+            ><datalist id="categoryList"></datalist>
+            <label
+              >Адрес записи<span
+                >/posts/<input
+                  id="slug"
+                  maxlength="80"
+                  placeholder="по заголовку"
+                  autocomplete="off" /></span
+            ></label>
+          </div>
+          <div id="toolbar" role="toolbar" aria-label="Оформление текста"></div>
+          <div class="prose" id="editor"></div>
+          <div class="stats"><span id="stats"></span><span>Ctrl + S &nbsp; Сохранить</span></div>
+        </div>
+      </div>
+    </div>
+    <input type="file" id="upload" accept="image/jpeg,image/png,image/webp,image/gif" hidden />
+    <dialog id="confirm">
+      <form method="dialog">
+        <h3 id="question"></h3>
+        <p id="explain"></p>
+        <div>
+          <button value="cancel">Отмена</button
+          ><button class="primary" value="yes" id="yes"></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

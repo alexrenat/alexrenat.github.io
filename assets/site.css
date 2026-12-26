@@ -136,3 +136,19 @@ dialog::backdrop{background:#12183266;backdrop-filter:blur(4px)}
 @media(max-width:600px){.grid{grid-template-columns:1fr}.meta{margin-top:14px}}
 @media(max-width:390px){.write svg{display:none}.tools{gap:2px}.filters button{padding:7px 9px}.meta{font-size:12px;gap:7px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.author-panel,.edit-post{display:flex;align-items:center;gap:7px;line-height:1.35;font-size:13px;font-weight:700}
+.author-panel{position:sticky;top:8px;align-self:center;z-index:6;border:1px solid #dfe5ff;color:#1547dc;background:#f3f6ff;padding:10px 22px;gap:22px;border-radius:26px;margin-top:8px;box-shadow:0 3px 20px #152b670a}
+.author-panel button{color:#606578}
+.author-panel a:hover,.edit-post:hover,.author-panel button:hover{color:#151724}
+.author-wrap{position:relative;min-width:0}
+.author-wrap:has(>[hidden]){display:none}
+.author-wrap>.card{display:block}
+.author-wrap>.edit-post{position:absolute;top:12px;right:12px;padding:10px;background:white;color:var(--ink);box-shadow:0 2px 12px #11255326;border-radius:24px}
+.author-wrap>.edit-post:hover{color:var(--accent)}
+.author-wrap>.edit-post span{display:none}
+.results .author-wrap>a:first-child{padding-right:65px}
+.results .author-wrap>a:first-child svg{display:none}
+.results .author-wrap>.edit-post{top:calc(50% - 19px);border:1px solid var(--line);box-shadow:none}
+.results .edit-post svg{position:static}
+article>.edit-post{color:var(--accent);float:right;margin-top:-22px}
+@media(max-width:600px){.author-panel{font-size:12px;gap:12px;padding:10px 14px}.author-panel .edit-post span{display:none}}

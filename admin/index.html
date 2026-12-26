@@ -12,8 +12,8 @@
     <title>Редактор · Alexrenat</title>
     <link rel="icon" href="/assets/logo.svg" />
     <link rel="stylesheet" href="/assets/site.css" />
-    <link rel="stylesheet" href="/admin/admin.css" />
-    <script type="module" src="/admin/app.js"></script>
+    <link rel="stylesheet" href="/admin/admin.css?v=3" />
+    <script type="module" src="/admin/app.js?v=3"></script>
   </head>
   <body>
     <div id="locked" hidden>
@@ -25,7 +25,9 @@
     <div id="studio" hidden>
       <aside>
         <div class="identity">
-          <img width="34" height="34" src="/assets/alex.jpg" alt="" /> Alexrenat
+          <a id="home" href="/" title="На главную" aria-label="Alexrenat, на главную">
+            <img width="34" height="34" src="/assets/alex.jpg" alt="" /> Alexrenat
+          </a>
           <button id="hide" title="Закрыть список"></button>
         </div>
         <button id="new" class="primary">Новая запись</button>

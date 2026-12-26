@@ -46,6 +46,19 @@ aside {
   height: 76px;
   flex-shrink: 0;
 }
+#home {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  border-radius: 12px;
+}
+#home:hover img,
+#home:focus-visible img {
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 4px var(--accent);
+}
 .identity img {
   border-radius: 50%;
 }
